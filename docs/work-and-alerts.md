@@ -4,9 +4,9 @@
 
 ## Filters
 
-- **All work**: everything, including forecasts.
+- **All work**: everything.
 - **Needs owner**: incidents nobody has claimed.
-- **Verify**: low-confidence reports, possible duplicates and unreviewed forecasts.
+- **Verify**: low-confidence reports, unverified public incidents, possible duplicates and unreviewed forecasts.
 - **Alerts**: unacknowledged alerts.
 - **Public**: public-map tasks, such as an evacuation zone draft that has not been published.
 - **Mine** and **Handoff**: work assigned to you, and work flagged for handoff.
@@ -36,9 +36,8 @@ If your team has set up email or webhook delivery, matching alerts are also sent
 
 Forecasts are future-looking signals, such as NWS watches and tropical storm guidance. They are kept apart from incidents so you can prepare before something happens.
 
-- Review them under **All work**. Start with severity 4+ and unreviewed ones.
-- **Forward Risk** suggests what the signal could become and how to prepare. Treat it as decision support.
-- **Acknowledge** marks a forecast as reviewed.
-- **Promote** turns it into an incident when it needs assignment, notes, event linking or alerting. Promoting twice does not create duplicates.
+- Forecasts nobody has reviewed yet are listed under **Verify** (and **All work**). Start with the most severe.
+- **Mark reviewed** records that the team has looked at it.
+- **Briefing → Handoff → Forward risk** shows what tracked forecasts could become and how to prepare. Treat it as decision support.
 
 Expired forecasts never raise alerts.

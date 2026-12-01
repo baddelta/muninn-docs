@@ -16,10 +16,10 @@ For practice, the admin may load sample data with **Seed Beta Rehearsal** on the
 
 1. **Sign in** and open **Command**. Select your event in the **Event** selector, if there is one.
 2. **Check the Data chip.** If feeds are degraded or not reporting, a quiet map may not mean a quiet day. See [Command](command.md#the-data-chip-can-i-trust-a-quiet-map).
-3. **Start with Needs attention**, not the full incident list. Read each row's reason labels, such as `New in 1h`, `Near selected area`, `Resource impact` and `Linked to selected event`.
-4. **Open an incident.** Read **Why it matters**, assign it to yourself, add a note, and set it to **Monitoring**.
+3. **Start with Needs attention**, not the full incident list. Read each row's reason chips, such as **New alert**, **Severity increased**, **Near selected event**, **Unassigned** and **Resource impact**.
+4. **Open an incident.** Read **Why it matters**, use **Assign to me**, add a team note, and set it to **Monitoring**.
 5. **Read each site's readiness line** in the event panel. Find the nearest deployable resource and any resource warnings.
-6. **Open Work.** Acknowledge an alert. Under **Verify**, review a forecast and either acknowledge or promote it.
+6. **Open Work.** Acknowledge an alert. Under **Verify**, review a forecast and **Mark reviewed**.
 7. **Open Resources.** Find a resource, check its **Verified** time, and submit a field report.
 8. **Open the event's Playbook** and mark a step **Done** or **Blocked**.
 9. **Open Briefing → Handoff.** Work through the completion checklist, then **Generate shift report**.

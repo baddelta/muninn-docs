@@ -10,7 +10,7 @@ Muninn is organised around what an operator needs to decide, not around raw data
 | **Work** | Act on everything that needs a person: alerts, unowned incidents, things to verify, forecasts and public-map tasks. |
 | **Resources** | Track trailers, caches, kits and service locations, and submit field reports. |
 | **Briefing** | Prepare shift handoff and find saved reports. |
-| **Admin** | Setup pages. Operators can open System health, Watch zones, Layers, Onboarding and Help; the rest is for admins. |
+| **Admin** | Setup pages. Operators can open System health, Watch zones, Layers, Settings (scoring, read-only), Onboarding and Help; the rest is for admins. |
 
 A typical shift loop: **Command** to understand the picture, **Work** to act, **Resources** to check field assets, **Briefing** to hand off.
 

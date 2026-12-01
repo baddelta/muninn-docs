@@ -26,7 +26,7 @@ Every status change is kept in the resource's history.
 
 **Add Resource** opens the form: name, type, status, location, home base, capacity, owner, notes and services. Name and a valid location are required.
 
-- Enter an address and use **Look Up Address** to fill in coordinates, or enter latitude and longitude directly.
+- Type an address or place in **Search address or place** and press **Find**, then pick a match to fill in the coordinates. Or enter latitude and longitude directly.
 - Or right-click the Command map and choose **Add resource here**.
 - The owner is a name ("County EMS") or one email address.
 

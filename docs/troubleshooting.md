@@ -1,10 +1,10 @@
 # Troubleshooting and FAQ
 
 ### I can't get past the access page.
-Use the exact email address your invite was sent to, and check spam for the code. If it still fails, contact the person who invited you.
+Use the exact email address your invite was sent to, and check spam for a message from `noreply@notify.cloudflare.com`. Codes expire after 10 minutes. See [Get access](getting-access.md) for the error messages. If it still fails, contact the person who invited you.
 
-### I signed in yesterday and now I'm signed out.
-Sessions end after 7 days, or after a day without use. An admin can also end sessions. Sign in again.
+### I signed in yesterday and now I have to sign in again.
+The email code step lasts 24 hours. Your Muninn session lasts up to 7 days, or a day without use, and an admin can also end it. Sign in again.
 
 ### The map is quiet. Is nothing happening?
 Check the **Data** chip at the top of Command first. If it says feeds are degraded or not reporting, incidents from those sources may be missing.

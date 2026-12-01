@@ -1,15 +1,15 @@
 # Command: the map and incident list
 
-**Command** is the default view. It starts with a compact summary, then the map and the incident list.
+**Command** is the default view: the map and the incident list, under a strip of context controls.
 
-## The summary tiles
+## The context strip
 
-- **Needs attention**: open actions and triage work.
-- **New changes**: recent or escalated signals.
-- **Areas affected**: your selected operating areas, event or watch zones.
-- **Resource issues**: resources that are out of date, unavailable or in maintenance. Deployed resources are never counted as out of date, because they are committed to a job.
+Along the top of Command:
 
-Use **Open Work**, **Review briefing** and **Prepare handoff** to jump to the next step.
+- the **Event** selector (see [Events and operating sites](events-and-sites.md));
+- the **Operating area** selector and **Use map bounds** (on a phone, under **More**);
+- the posture chip;
+- the **Data** chip.
 
 ## The Data chip: can I trust a quiet map?
 
@@ -35,7 +35,7 @@ Posture (Normal, Elevated, Critical) summarises how serious things are. The chip
 - Pan and zoom to explore. Click a marker for its details.
 - Nearby incidents group into clusters. Click a cluster to see what is inside, then **Zoom in**.
 - Markers are coloured and shaped by incident type.
-- Change the base map with the style switcher at the bottom left: **Light**, **Dark**, **Street** or **Satellite**.
+- Change the base map at the foot of the layers panel: **Light**, **Dark**, **Street** or **Sat** (satellite).
 - Right-click (or long-press on touch) for the map menu, for example **Add resource here**.
 - Turn layers on and off with the layers button. See [Map layers](map-layers.md).
 

@@ -1,6 +1,6 @@
 # Map layers
 
-Open the layers button at the top left of Command's map. Layers are grouped into **Threats**, **Weather**, **Sensors**, **Infrastructure** and **Context**. Use a section's toggle or **All/None** to switch a group at once.
+Open the layers button at the top left of Command's map. Layers are grouped into **Threats**, **Sensors**, **Infrastructure** and **Context**. **Show all** and **Hide all** switch every incident type at once. Incident types with no active incidents are hidden until you press **Show N empty incident types**.
 
 Your layer choices are yours alone. **Save layers** keeps them for your login, **Reset** returns to the defaults, and the presets switch between common mixes: **Operator focus**, **Infrastructure** and **Event response**.
 
@@ -56,6 +56,6 @@ Under **Facility types**: Hospitals, Urgent care, Fire stations, Law enforcement
 - **Flood zones**: FEMA flood hazard areas (zoom 8 or closer).
 - **Resources**: your team's resource inventory. Faded dots are in maintenance or unavailable.
 - **Events** and **Watch zones**: the areas your team monitors.
-- **Custom layers**: GeoJSON overlays added by your team.
+- **Uploaded layers**: GeoJSON overlays added by your team. Your choice to show or hide one applies to you only.
 
 Fire perimeters and TFRs are map features, not incidents, so they have no actions or notes.

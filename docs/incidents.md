@@ -6,7 +6,7 @@ There is no separate incidents page. You work incidents from **Command** and **W
 
 - Location, source and type-specific details (magnitude, acres burned, containment and so on).
 - **Why it matters**: the reasons it is ranked where it is, nearby hazards and matched watch zones.
-- **People exposed**: an estimate of residents inside the incident's area, from census data. Hidden when unknown.
+- **People exposed**: an estimate of residents inside the incident's area, from US census data. An incident with no area of its own is sized from its data: a wildfire from its burned acres plus 3 km, an earthquake of magnitude 3.5 or more from its area of strong shaking, and a power outage as customers out × 2.5. Other point incidents, and places outside the US, show no figure. Hidden when unknown or zero.
 - **Score**: a 0–100 relevance score with its breakdown and a confidence badge. A high score with low confidence means the data needs a closer look.
 - **Timeline**: started, updated and resolved times, related incidents, and the change history.
 - Owner, workflow status and team notes.
@@ -20,7 +20,7 @@ There is no separate incidents page. You work incidents from **Command** and **W
 | **Monitoring** | Being watched for changes. |
 | **Handoff Ready** | Ready to pass to the next shift or team. |
 
-Use **Assign to Me**, **Handoff Ready** or the workflow selector. Quick actions on rows: **Assign**, **Monitor**, **Handoff**, **Note**, **Dismiss**.
+Use **Assign to me** or the workflow selector in the incident panel, and **Prepare handoff** (under Team notes) to flag it for the next shift. **Do next** suggests the most useful actions for the incident. In Work you can also select several incidents and use **Assign to me**, **Monitor** or **Mark handoff**.
 
 ## Team notes and mentions
 
