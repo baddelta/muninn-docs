@@ -1,4 +1,4 @@
-# Muninn beta guide
+# Muninn Beta Guide
 
 Muninn is a situational awareness tool for response teams. It gathers public incident feeds (weather warnings, wildfires, earthquakes, road closures, evacuation zones and more) into one map, ranks what needs attention, and helps your team track resources and hand off between shifts.
 
